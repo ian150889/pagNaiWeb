@@ -1,0 +1,187 @@
+.app-footer {
+  background-color: var(--background-light); /* Fondo claro original */
+  color: var(--text-dark);
+  font-family: var(--font-main);
+  position: relative;
+  overflow: hidden;
+  padding: 5rem 0 2rem 0;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.app-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-green) 0%, var(--text-green-light) 50%, var(--text-blue-light) 100%);
+}
+
+.footer-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+/* Identidad Visual */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+.footer-logo {
+  height: 40px;
+  width: auto;
+  /* Eliminado el invert(1) para que el logo se vea bien en fondo claro si es necesario, 
+     pero mantengo el original si el logo ya es oscuro */
+}
+.brand-text {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+.text-highlight {
+  color: var(--primary-green);
+}
+.brand-desc {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Secciones Columnas */
+.footer-col h3 {
+  color: var(--text-dark); /* Títulos oscuros */
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  position: relative;
+  margin-top: 0;
+}
+.footer-col h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -0.5rem;
+  width: 30px;
+  height: 2.5px;
+  background-color: var(--primary-green);
+  border-radius: 2px;
+}
+.footer-col p {
+  margin: 0 0 0.8rem 0;
+}
+
+/* Links Rapidos */
+.links-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.links-col ul li {
+  margin-bottom: 0.8rem;
+}
+.links-col ul li a {
+  color: #555;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: block;
+}
+.links-col ul li a:hover {
+  color: var(--primary-green);
+  transform: translateX(5px);
+}
+
+/* Contacto Directo */
+.email-link {
+  color: #555;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.email-link:hover {
+  color: var(--primary-green);
+}
+.whatsapp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: rgba(18, 208, 129, 0.1);
+  color: var(--primary-green);
+  border: 1px solid rgba(18, 208, 129, 0.3);
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+.whatsapp-badge:hover {
+  background: var(--primary-green);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(18, 208, 129, 0.3);
+}
+.whatsapp-badge .wa-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Redes Sociales */
+.social-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0.08); /* Círculo oscuro para contraste */
+  border-radius: 50%;
+  color: var(--text-dark); /* Icono oscuro */
+  transition: all 0.3s ease;
+}
+.social-icon svg {
+  width: 18px;
+  height: 18px;
+}
+.social-icon:hover {
+  background-color: var(--primary-green);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(18, 208, 129, 0.4);
+  color: white; /* Icono blanco en hover verde */
+}
+
+/* Copyright Bottom */
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Responsividad */
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 576px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

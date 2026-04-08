@@ -1,0 +1,56 @@
+<div class="chatbot-container">
+  
+  <!-- Chat Window -->
+  <div class="chat-window" [class.open]="isOpen()">
+    <div class="chat-header">
+      <div class="header-info">
+        <div class="avatar">
+          <img src="assets/icons/logNaiWeb.png" alt="NaiBot">
+          <span class="status-indicator"></span>
+        </div>
+        <div>
+          <h4>NaiBot</h4>
+          <span class="status-text">En línea</span>
+        </div>
+      </div>
+      <button class="close-btn" (click)="toggleChat()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+      </button>
+    </div>
+
+    <div class="chat-body" #chatBody>
+      <div class="message-wrapper" *ngFor="let msg of messages()" [ngClass]="msg.sender">
+        
+        <ng-container *ngIf="msg.sender === 'bot'; else userMsg">
+           <div class="avatar-bot">N</div>
+           <div class="msg-bubble">
+              <span *ngIf="!msg.isButton">{{ msg.text }}</span>
+              <a *ngIf="msg.isButton" [href]="msg.link" target="_blank" class="msg-btn">{{ msg.text }}</a>
+           </div>
+        </ng-container>
+
+        <ng-template #userMsg>
+          <div class="msg-bubble">{{ msg.text }}</div>
+        </ng-template>
+
+      </div>
+    </div>
+
+    <!-- Opciones de Bot -->
+    <div class="chat-options-container">
+      <p class="options-title">Selecciona una opción:</p>
+      <div class="options-grid">
+        <button *ngFor="let opt of options" class="option-pill" (click)="handleOptionClick(opt)">
+          {{ opt.label }}
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Launcher -->
+  <button class="chat-launcher" (click)="toggleChat()" [class.hidden]="isOpen()">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="launcher-icon">
+      <path d="M12 2C6.477 2 2 6.477 2 12c0 1.708.432 3.321 1.198 4.745L2.3 22l5.445-.884A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18c-1.42 0-2.775-.3-4-.838l-.29-.12-3.265.53.54-3.18-.13-.3A7.957 7.957 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8zm-2-8a1 1 0 11-2 0 1 1 0 012 0zm5 0a1 1 0 11-2 0 1 1 0 012 0zm3 0a1 1 0 11-2 0 1 1 0 012 0z"/>
+    </svg>
+  </button>
+</div>

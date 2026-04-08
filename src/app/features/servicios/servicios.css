@@ -1,0 +1,172 @@
+.servicios-page {
+  width: 100vw;
+  min-height: 100vh;
+  background: url('/assets/img/material/bagroundServicios1.png') center/cover fixed;
+  padding-bottom: 0;
+}
+.header-spacer {
+  height: 100px;
+}
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+.text-center {
+  text-align: center;
+}
+.page-title {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+.text-highlight {
+  color: var(--primary-green);
+}
+.subtitle {
+  font-size: 1.3rem;
+  color: #666;
+  margin-bottom: 4rem;
+}
+
+/* Grilla Servicios */
+.srv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+.srv-card {
+  background: var(--white);
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-bottom: 4px solid transparent;
+  display: flex;
+  flex-direction: column;
+}
+.srv-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(18, 208, 129, 0.15);
+  border-bottom: 4px solid var(--primary-green);
+}
+.srv-icon-wrap {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem auto;
+  background: rgba(18, 208, 129, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.srv-icon {
+  font-size: 2.5rem;
+}
+.srv-card h3 {
+  color: var(--text-dark);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.srv-desc {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.srv-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  flex-grow: 1;
+}
+.srv-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.8rem;
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+.srv-features svg {
+  width: 18px;
+  height: 18px;
+  color: var(--primary-green);
+  flex-shrink: 0;
+}
+.srv-action-btn {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(18, 208, 129, 0.1);
+  color: var(--primary-green);
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+.srv-card:hover .srv-action-btn {
+  background: var(--primary-green);
+  color: var(--white);
+}
+
+/* Clientes Section */
+.clientes-section {
+  background-color: var(--white);
+  padding: 4rem 0 6rem 0;
+}
+.section-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 4rem;
+}
+.clientes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+.cliente-logo-wrap {
+  background: rgba(35, 38, 43, 0.9); /* Plomo oscuro elegante */
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--primary-green, #00ff88); /* Contorno verde NaiWeb */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  aspect-ratio: 16/9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cliente-logo-wrap:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 255, 136, 0.25);
+  border-color: #fff;
+}
+.cliente-logo-wrap img {
+  max-width: 100%;
+  max-height: 100px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+.cliente-logo-wrap:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.cliente-logo-wrap:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .page-title { font-size: 2.8rem; }
+  .section-title { font-size: 2.2rem; }
+  .srv-card { padding: 2rem 1.5rem; }
+}

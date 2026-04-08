@@ -1,0 +1,42 @@
+{
+  "albums": [
+    {
+      "id": "kill-di-ego",
+      "title": "Kill di Ego",
+      "coverUrl": "assets/audio/portadas/portada_kill_di_ego.png",
+      "tracks": [
+        { "title": "Amor al Prójimo", "fileUrl": "assets/audio/dicografias/kill_di_ego/Amor al Projimo Hunterx Tech.mp3" },
+        { "title": "Amor Fati", "fileUrl": "assets/audio/dicografias/kill_di_ego/Amor Fati HunterxTech.mp3" },
+        { "title": "Final Kiss", "fileUrl": "assets/audio/dicografias/kill_di_ego/Final Kiss Hunterx Tech.mp3" },
+        { "title": "Free Ya Mind", "fileUrl": "assets/audio/dicografias/kill_di_ego/Free Ya Mind HunterxTech.mp3" },
+        { "title": "Kill di Ego", "fileUrl": "assets/audio/dicografias/kill_di_ego/Kill di Ego HunterxTech.mp3" },
+        { "title": "No Enemies", "fileUrl": "assets/audio/dicografias/kill_di_ego/No Eniemies HunterxTech.mp3" },
+        { "title": "Qué es la Libertad", "fileUrl": "assets/audio/dicografias/kill_di_ego/Que es  la Libertad HunterxTech.mp3" }
+      ]
+    },
+    {
+      "id": "lucha-por-ideales",
+      "title": "Lucha por Ideales",
+      "coverUrl": "assets/audio/portadas/portada_lucha_por_ideales.png",
+      "tracks": [
+        { "title": "Enseña a Pescar", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/EnsenaAPescar HunterxTech.mp3" },
+        { "title": "Grandes Maestros", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/Grandes Maestros HunterxTech.mp3" },
+        { "title": "Hombres Burbuja", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/Hombres Burbuja HunterxTech.mp3" },
+        { "title": "Lucha por Nuestros Ideales", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/Lucha por Nuestros Ideales Hunterx Tech.mp3" },
+        { "title": "Mi Prima", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/Mi prima HunterxTech.mp3" },
+        { "title": "Nido de Ratas", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/Nido-de-ratas-Hunter-x-Tech.mp3" },
+        { "title": "Ya eres Humano", "fileUrl": "assets/audio/dicografias/lucha_por_Ideales/Ya eres Humano HunterxTech.mp3" }
+      ]
+    },
+    {
+      "id": "se-tu-mismo",
+      "title": "Se tu Mismo",
+      "coverUrl": "assets/audio/portadas/portada_se_tu_mism.png",
+      "tracks": [
+        { "title": "Aprendizaje", "fileUrl": "assets/audio/dicografias/se_tu_mismo/aprendizaje.mp3" },
+        { "title": "Despierta", "fileUrl": "assets/audio/dicografias/se_tu_mismo/despierta.mp3" },
+        { "title": "Hombres Burbuja", "fileUrl": "assets/audio/dicografias/se_tu_mismo/hombresbusbuja.mp3" }
+      ]
+    }
+  ]
+}

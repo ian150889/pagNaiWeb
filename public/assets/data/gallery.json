@@ -1,0 +1,59 @@
+{
+  "galleries": [
+    {
+      "id": "mis-bonsais",
+      "title": "Bonsáis",
+      "description": "El arte del bonsái desde el respeto a la vida: cultivando paciencia y dejándolos crecer de forma natural sin podarlos.",
+      "folderPath": "assets/img/hobbies/bonsai/",
+      "images": [
+        "bonsai01.jpg", "bonsai02.jpg", "bonsai03.jpg", "bonsai04.jpg"
+      ]
+    },
+    {
+      "id": "mis-perros",
+      "title": "Negro y las Schnauzers",
+      "description": "Momentos y paseos de mis grandes compañeros por Arequipa.",
+      "folderPath": "assets/img/hobbies/img_nwg/",
+      "images": [
+        "aqp_perros01.png", "aqp_perros02.jpg", "aqp_perros03.jpg", "aqp_perros04.jpg"
+      ]
+    },
+    {
+      "id": "black-and-white",
+      "title": "Fotografía en Blanco y Negro",
+      "description": "Exploración de luces, sombras y contrastes.",
+      "folderPath": "assets/img/hobbies/img_blac/",
+      "images": [
+        "aqp_black01.jpg", "aqp_black02.jpg", "aqp_black03.jpg", "aqp_black04.jpg", "aqp_black05.jpg",
+        "aqp_black06.jpg", "aqp_black07.jpg", "aqp_black08.jpg", "aqp_black09.jpg", "aqp_black10.jpg",
+        "aqp_black11.jpg", "aqp_black12.jpg", "aqp_black13.jpg", "aqp_black14.jpg", "aqp_black15.jpg",
+        "aqp_black16.jpg", "aqp_black17.jpg", "aqp_black18.jpg", "aqp_black19.jpg", "aqp_black20.jpg",
+        "aqp_black21.jpg", "aqp_black22.jpg", "aqp_black23.jpg", "aqp_black24.jpg", "aqp_black25.jpg",
+        "aqp_black26.jpg", "aqp_black27.jpg", "aqp_black28.jpg", "aqp_black29.jpg", "aqp_black30.jpg",
+        "aqp_black31.jpg"
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Fotografía a Color",
+      "description": "Capturando la esencia y vibranza del entorno.",
+      "folderPath": "assets/img/hobbies/img_colrs/",
+      "images": [
+        "aqp_colr01.jpg", "aqp_colr02.jpg", "aqp_colr03.jpg", "aqp_colr04.jpg", "aqp_colr05.jpg",
+        "aqp_colr06.jpg", "aqp_colr07.jpg", "aqp_colr08.jpg", "aqp_colr09.jpg", "aqp_colr10.jpg",
+        "aqp_colr11.jpg", "aqp_colr12.jpg", "aqp_colr13.jpg", "aqp_colr14.jpg", "aqp_colr15.jpg",
+        "aqp_colr16.jpg", "aqp_colr17.jpg", "aqp_colr18.jpg", "aqp_colr19.jpg", "aqp_colr20.jpg",
+        "aqp_colr21.jpg", "aqp_colr22.jpg", "aqp_colr23.jpg", "aqp_colr24.jpg", "aqp_colr25.jpg",
+        "aqp_colr26.jpg", "aqp_colr27.jpg", "aqp_colr28.jpg", "aqp_colr29.jpg", "aqp_colr34.jpg", "aqp_colr35.jpg",
+        "aqp_colr36.jpg", "aqp_colr37.jpg", "aqp_colr38.jpg", "aqp_colr39.jpg", "aqp_colr40.jpg",
+        "aqp_colr41.jpg", "aqp_colr42.jpg", "aqp_colr43.jpg", "aqp_colr44.jpg", "aqp_colr45.png",
+        "aqp_colr46.png", "aqp_colr47.png", "aqp_colr48.jpg", "aqp_colr49.png", "aqp_colr50.jpg",
+        "aqp_colr51.jpg", "aqp_colr52.jpg", "aqp_colr53.jpg", "aqp_colr54.jpg", "aqp_colr55.jpg",
+        "aqp_colr56.jpg", "aqp_colr57.jpg", "aqp_colr58.jpg", "aqp_colr59.jpg", "aqp_colr60.jpg",
+        "aqp_colr61.jpg", "aqp_colr62.jpg", "aqp_colr63.jpg", "aqp_colr64.jpg", "aqp_colr65.jpg",
+        "aqp_colr66.jpg", "aqp_colr67.jpg", "aqp_colr68.jpg", "aqp_colr69.jpg", "aqp_colr70.jpg",
+        "aqp_colr71.jpg", "aqp_colr72.jpg", "aqp_colr73.jpg", "aqp_colr74.jpg"
+      ]
+    }
+  ]
+}

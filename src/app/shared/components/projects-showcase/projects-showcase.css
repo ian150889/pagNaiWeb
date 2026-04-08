@@ -1,0 +1,148 @@
+.hobbies-portfolio-section {
+  padding: 100px 5%;
+  min-height: auto;
+  transition: background-color 0.8s ease;
+  overflow: hidden;
+}
+
+.portfolio-header {
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.section-title.animate-text {
+  text-align: center;
+  max-width: 1000px;
+  line-height: 1.2;
+  font-size: 3.5rem; /* Valor por defecto movido desde Inline CSS */
+  color: #ffffff !important;
+  margin-bottom: 1.5rem;
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.subtitle.animate-text {
+  text-align: center;
+  line-height: 1.6;
+  color: #e0e0e0 !important;
+  font-size: 1.4rem;
+  max-width: 800px;
+  margin: 0 auto 3rem auto;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+@media (max-width: 768px) {
+  .section-title.animate-text {
+    font-size: 2.1rem !important; /* Reducimos para que quepa "Programas" */
+  }
+  .subtitle.animate-text {
+    font-size: 1.1rem !important;
+  }
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.project-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+
+.project-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.project-card:hover .project-img-wrap img {
+  transform: scale(1.05);
+}
+
+.cover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.4s ease;
+}
+
+.project-card:hover .cover-overlay {
+  opacity: 1;
+}
+
+.view-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 24px;
+  background: var(--primary-green);
+  color: #fff;
+  border-radius: 30px;
+  font-weight: 500;
+  transform: translateY(20px);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-decoration: none;
+}
+
+.project-card:hover .view-btn {
+  transform: translateY(0);
+}
+
+.view-btn:hover {
+  background: #0ea775;
+}
+
+.project-info {
+  padding: 24px;
+}
+
+.project-info h3 {
+  color: #fff;
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.project-info p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}

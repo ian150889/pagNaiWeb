@@ -1,0 +1,356 @@
+{
+  "profile": {
+    "name": "Ian Ramirez",
+    "headline": "Junior Cybersecurity Analyst | Full Stack Developer | Founder of NaiWeb",
+    "about": "Mi viaje profesional comenzó en la gestión operativa de sectores críticos como la minería y la logística. Poco a poco, mi vocación me llevó hacia la programación y la ciberseguridad. Lo que empezó como un pasatiempo dedicado al ethical hacking se ha convertido en mi pasión fundamental y en el núcleo de mi emprendimiento, NaiWeb (Nai Industries). Actualmente soy un profesional Junior en ciberseguridad, en constante aprendizaje y certificación, construyendo arquitecturas web y desarrollando automatizaciones con Python. NaiWeb representa mi compromiso para crear soluciones tecnológicas innovadoras.",
+    "mainFocus": [
+      "Web Development",
+      "Cybersecurity",
+      "Python Automation"
+    ]
+  },
+  "experience": [
+    {
+      "company": "NaiWeb (Nai Industries)",
+      "role": "Founder & Lead Developer",
+      "period": "2025 - Present",
+      "description": "Liderando el desarrollo integral de la compañía. Diseño de arquitecturas web, despliegue de soluciones tecnológicas e implementación de prácticas de ciberseguridad a nivel junior.",
+      "logo": "assets/icons/logNaiWeb.png"
+    },
+    {
+      "company": "Tecnica Sociedad Anonima Cerrada",
+      "role": "Asesor de Ventas B2B",
+      "period": "2021 - 2025",
+      "description": "Gestión comercial y ventas de químicos industriales y productos de limpieza especializados para el sector corporativo.",
+      "logo": "assets/icons/logTrabajo/tecnica.png"
+    },
+    {
+      "company": "Diovic Tactical Security S.A.C.",
+      "role": "Asistente de Gerencia | IT & Administration",
+      "period": "2020 - 2021",
+      "description": "Soporte directo a la gerencia. Optimización de la administración interna e implementación de protocolos básicos de seguridad de la información.",
+      "logo": "assets/icons/logTrabajo/diovic.png"
+    },
+    {
+      "company": "Marada S.R.L.",
+      "role": "Control de Cámaras Internas & Network Security",
+      "period": "2019",
+      "description": "Monitoreo de sistemas CCTV. Análisis inicial de vulnerabilidades en la red de vigilancia y soporte técnico.",
+      "logo": "assets/icons/logTrabajo/zeus.png"
+    },
+    {
+      "company": "Ligabue Catering Peru S.A.C.",
+      "role": "Administrador de Operación",
+      "period": "2018",
+      "description": "Gestión de operaciones en campamento minero San Rafael, control de presupuestos y logística.",
+      "logo": "assets/icons/logTrabajo/ligabue.png"
+    },
+    {
+      "company": "Danper Trujillo S.A.C.",
+      "role": "Consultor de Procesos",
+      "period": "2018",
+      "description": "Análisis y mejora continua de los procesos operativos para aumentar la eficiencia.",
+      "logo": "assets/icons/logTrabajo/danper.png"
+    },
+    {
+      "company": "Servicios Generales Camvel E.I.R.L.",
+      "role": "Administrador de Operación",
+      "period": "2015 - 2017",
+      "description": "Administración operativa de los servicios prestados a Komatsu.",
+      "logo": "assets/icons/logTrabajo/camvel.png"
+    },
+    {
+      "company": "Aramark Peru S.A.C.",
+      "role": "Planificador Junior a Senior Planner",
+      "period": "2014 - 2015",
+      "description": "Planificación estratégica de operaciones en campamento minero Las Bambas. Evolución de Junior a Senior por optimización de recursos.",
+      "logo": "assets/icons/logTrabajo/aramark.png"
+    },
+    {
+      "company": "Rico Pollo SAC",
+      "role": "Asistente de Despacho / Supervisor",
+      "period": "2013 - 2014",
+      "description": "Inicié como Asistente de Despacho y fui promovido a Supervisor, liderando equipos en la cadena de distribución.",
+      "logo": "assets/icons/logTrabajo/ricoPollo.png"
+    },
+    {
+      "company": "Tiendas por Departamento Ripley S.A.C.",
+      "role": "Vendedor Part Time",
+      "period": "2010 - 2012",
+      "description": "Atención al cliente, cumplimiento de metas de ventas y manejo de inventario.",
+      "logo": "assets/icons/logTrabajo/ripley.png"
+    },
+    {
+      "company": "Consorcio Peru - Murcia S.A.C.",
+      "role": "Control de Calidad",
+      "period": "2009 - 2010",
+      "description": "Inspección de procesos para garantizar el cumplimiento de los estándares de calidad de la empresa.",
+      "logo": "assets/icons/logTrabajo/copemur.png"
+    }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "name": "Desarrollo Front End y Back End",
+      "issuer": "Tecsup",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/tecsup.png"
+    },
+    {
+      "id": 2,
+      "name": "CS50's Introduction to Cybersecurity",
+      "issuer": "Harvard University (HarvardX)",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/harvard.png"
+    },
+    {
+      "id": 3,
+      "name": "Getting Started with Cisco Packet Tracer",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/cisco.png"
+    },
+    {
+      "id": 4,
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/cisco.png"
+    },
+    {
+      "id": 5,
+      "name": "Python Essentials 1",
+      "issuer": "Python Institute / Cisco",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/cisco.png"
+    },
+    {
+      "id": 6,
+      "name": "Network Defense",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/cisco.png"
+    },
+    {
+      "id": 7,
+      "name": "Endpoint Security",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/cisco.png"
+    },
+    {
+      "id": 8,
+      "name": "Cyber Threat Management",
+      "issuer": "Cisco Networking Academy",
+      "year": "2025",
+      "status": "Completed",
+      "logo": "assets/icons/logos/cisco.png"
+    },
+    {
+      "id": 9,
+      "name": "Primeros Auxilios",
+      "issuer": "Segpol",
+      "year": "2021",
+      "status": "Completed",
+      "logo": "assets/icons/logos/priAuxilios.png"
+    },
+    {
+      "id": 10,
+      "name": "MATPEL I",
+      "issuer": "Segpol",
+      "year": "2021",
+      "status": "Completed",
+      "logo": "assets/icons/logos/matpel1.png"
+    },
+    {
+      "id": 11,
+      "name": "MATPEL II",
+      "issuer": "Segpol",
+      "year": "2021",
+      "status": "Completed",
+      "logo":"assets/icons/logos/matpel2.png"
+    },
+    {
+      "id": 12,
+      "name": "Rescate Vehicular",
+      "issuer": "Segpol",
+      "year": "2021",
+      "status": "Completed",
+      "logo": "assets/icons/logos/resVehic.png"
+    },
+    {
+      "id": 13,
+      "name": "Calidad e Inocuidad en la industria alimentaria",
+      "issuer": "Universidad Catolica Santa Maria",
+      "year": "2019",
+      "status": "Completed",
+      "logo":"assets/icons/logos/ucsm.png"
+    },
+    {
+      "id": 14,
+      "name": "Administración de la calidad",
+      "issuer": "Universidad Catolica Santa Maria",
+      "year": "2018",
+      "status": "Completed",
+      "logo": "assets/icons/logos/ucsm.png"
+    },
+    {
+      "id": 15,
+      "name": "Ing. Industrias Alimentarias",
+      "issuer": "Universidad Catolica Santa Maria",
+      "year": "2014",
+      "status": "Completed",
+      "logo": "assets/icons/logos/ucsm.png"
+    }
+  ],
+  "hobbies": [
+    {
+      "category": "Technology & Labs",
+      "items": [
+        { "name": "Prácticas de Ethical Hacking", "image": "assets/img/hobbies/tech/hacking.jpg" },
+        { "name": "Análisis de vulnerabilidades", "image": "assets/img/hobbies/tech/vuln.jpg" }
+      ]
+    },
+    {
+      "category": "Music",
+      "items": [
+        { "name": "Composición en Piano", "image": "assets/img/hobbies/music/piano.jpg" },
+        { "name": "Tocar Guitarra", "image": "assets/img/hobbies/music/guitar.jpg" },
+        { "name": "Producción musical", "image": "assets/img/hobbies/music/prod.jpg" }
+      ]
+    },
+    {
+      "category": "Gaming",
+      "items": [
+        { "name": "StarCraft", "image": "assets/icons/logoHobbies/starCraft.png" },
+        { "name": "Dota 2", "image": "assets/icons/logoHobbies/dota2.png" },
+        { "name": "God of War", "image": "assets/icons/logoHobbies/godOfWar.png" },
+        { "name": "Soul Reaver", "image": "assets/icons/logoHobbies/soulReaver.png" },
+        { "name": "Wukong", "image": "assets/icons/logoHobbies/wukong.png" },
+        { "name": "Street Fighter", "image": "assets/icons/logoHobbies/streetFighter.png" }
+      ]
+    },
+    {
+      "category": "Books",
+      "items": [
+        { "name": "Meditaciones - Marco Aurelio", "image": "assets/icons/logoLibros/meditaciones.png" },
+        { "name": "Cartas a Lucilio - Séneca", "image": "assets/icons/logoLibros/seneca.png" },
+        { "name": "El Enquiridión - Epicteto", "image": "assets/icons/logoLibros/epicteto.png" },
+        { "name": "Habitos Atomicos", "image": "assets/icons/logoLibros/habitosAtomicos.png" },
+        { "name": "El libro de los cinco anillos", "image": "assets/icons/logoLibros/libroCincoAnillos.png" },
+        { "name": "El Poder del Ahora", "image": "assets/icons/logoLibros/elPoderDelAhora.png" },
+        { "name": "El Arte de la Guerra", "image": "assets/icons/logoLibros/elArteDeLaGuerra.png" },
+        { "name": "El Principe", "image": "assets/icons/logoLibros/elPrincipe.png" },
+        { "name": "El Juego Infinito", "image": "assets/icons/logoLibros/elJuegoInfinito.png" },
+        { "name": "La Felicidad en el Trabajo", "image": "assets/icons/logoLibros/felicidadEnElTrabajo.png" },
+        { "name": "El Hombre Mas Rico de Babilonia", "image": "assets/icons/logoLibros/elHombreMasRicoDeBabilonia.png" },
+        { "name": "El Alquimista", "image": "assets/icons/logoLibros/elAlquimista.png" },
+        { "name": "El monje que vendio su Ferrari", "image": "assets/icons/logoLibros/elMonjeQueVendioSuFerrari.png" },
+        { "name": "Vendes o Vendes", "image": "assets/icons/logoLibros/vendesOVendes.png" },
+        { "name": "Senor de los Anillos La comunidad del Anillo", "image": "assets/icons/logoLibros/anilloComunidad.png" },
+        { "name": "Senor de los Anillos Las dos Torres", "image": "assets/icons/logoLibros/anilloDosTorres.png" },
+        { "name": "Senor de los Anillos El Retorno del Rey", "image": "assets/icons/logoLibros/anilloRetornoRey.png" },
+        { "name": "Senor de los Anillos El hobbit", "image": "assets/icons/logoLibros/anillosHobbit.png" },
+        { "name": "Siddhartha", "image": "assets/icons/logoLibros/siddhartha.png" },
+        { "name": "Mahabharata", "image": "assets/icons/logoLibros/mahabharata.png" },
+        { "name": "Crear o Morir", "image": "assets/icons/logoLibros/crearOMorir.png" },
+        { "name": "Indigno de Ser Humano", "image": "assets/icons/logoLibros/indignoDeSerHumano.png" },
+        { "name": "Colmillo Blanco", "image": "assets/icons/logoLibros/colmilloBlanco.png" },
+        { "name": "La Llamada de lo Salvaje", "image": "assets/icons/logoLibros/laLlamadaDeLoSalvaje.png" },
+        { "name": "Intruccion al Psicoanalisis", "image": "assets/icons/logoLibros/intruccionAlPsicoanalisis.png" },
+        { "name": "El libro Rojo", "image": "assets/icons/logoLibros/elLibroRojo.png" },
+        { "name": "El Idiota", "image": "assets/icons/logoLibros/elIdiota.png" },
+        { "name": "Crimen y Castigo", "image": "assets/icons/logoLibros/crimenYCastigo.png" },
+        { "name": "Noches Blancas", "image": "assets/icons/logoLibros/nochesBlancas.png" },
+        { "name": "El Principito", "image": "assets/icons/logoLibros/elPrincipito.png" },
+        { "name": "JavaScript Documentacion", "image": "assets/icons/logoLibros/javaScript.png" },
+        { "name": "Angular Documentacion", "image": "assets/icons/logoLibros/angularDoc.png" },
+        { "name": "Python Documentacion", "image": "assets/icons/logoLibros/python.png" }
+      ]
+    },
+    {
+      "category": "Wellness",
+      "items": [
+        { "name": "Artes Marciales (Muay Thai, Krav Maga, Kung Fu)", "image": "assets/img/hobbies/wellness/martial.jpg" },
+        { "name": "Tai Chi", "image": "assets/img/hobbies/wellness/taichi.jpg" }
+      ]
+    },
+    {
+      "category": "Nature",
+      "items": [
+        { "name": "Cuidado de Bonsáis", "image": "assets/img/hobbies/bonsai/care.jpg" }
+      ]
+    }
+  ],
+  "bonsaiSteps": [
+    {
+      "step": 1,
+      "title": "Selección de la Especie y Material",
+      "description": "El éxito de un bonsái comienza con la elección del material adecuado. Busca árboles con un 'nebari' (raíces superficiales) fuerte y un tronco con una conicidad natural. Especies como el Enebro (Juniperus), el Pino o el Arce Japonés son ideales para principiantes debido a su resistencia y belleza estética. Es vital observar que el ejemplar esté sano y libre de plagas antes de iniciar cualquier trabajo.",
+      "image": "assets/img/hobbies/bonsai/steps/step1.png"
+    },
+    {
+      "step": 2,
+      "title": "Poda de Estructura y Formación",
+      "description": "En este paso definimos el 'alma' del árbol. Se eliminan las ramas que crecen verticalmente, las que se cruzan o las que nacen en el mismo punto del tronco. Aplicamos la regla de 'menos es más', buscando una estructura de ramas alterna que cree una sensación de profundidad y equilibrio. La poda drástica inicial permite que la energía del árbol se concentre en las ramas que realmente formarán la silueta definitiva.",
+      "image": "assets/img/hobbies/bonsai/steps/step2.png"
+    },
+    {
+      "step": 3,
+      "title": "Alambrado y Posicionamiento",
+      "description": "El alambrado es la técnica que permite modelar la dirección de las ramas. Usando alambre de aluminio o cobre, se envuelve la rama en un ángulo de 45 grados, permitiendo doblarla sin romperla para imitar la forma de un árbol centenario azotado por el viento. Esta técnica requiere precisión y cuidado para no dañar la corteza, y el alambre debe retirarse antes de que se 'clave' en la madera mientras la rama crece.",
+      "image": "assets/img/hobbies/bonsai/steps/step3.png"
+    },
+    {
+      "step": 4,
+      "title": "Trasplante y Preparación del Suelo",
+      "description": "Un bonsái necesita un sustrato que equilibre el drenaje, la aireación y la retención de humedad. Mezclas de Akadama, Kiryu y piedra volcánica son las más profesionales. Durante el trasplante, se recortan las raíces radialmente para fomentar un sistema radicular fino y compacto que quepa en macetas poco profundas, las cuales son esenciales para mantener el tamaño reducido del árbol y su estética zen.",
+      "image": "assets/img/hobbies/bonsai/steps/step4.png"
+    },
+    {
+      "step": 5,
+      "title": "Cuidados, Refinamiento y Paciencia",
+      "description": "El bonsái nunca está 'terminado'. El quinto paso es un proceso continuo de pinzado de nuevos brotes, riego controlado y abonado estacional. La verdadera maestría reside en la paciencia: dejar que las cicatrices de poda sanen y que la corteza adquiera ese aspecto rugoso y antiguo. Es una disciplina que enseña a valorar el paso del tiempo y la armonía con la naturaleza.",
+      "image": "assets/img/hobbies/bonsai/steps/step5.png"
+    }
+  ],
+  "bonsaiTypes": [
+    {
+      "name": "Chokkan",
+      "style": "Vertical Formal",
+      "description": "Se caracteriza por un tronco perfectamente recto y una distribución simétrica de las ramas.",
+      "image": "assets/img/hobbies/bonsai/types/chokkan.png"
+    },
+    {
+      "name": "Moyogi",
+      "style": "Vertical Informal",
+      "description": "El tronco presenta curvas elegantes sin perder el equilibrio vertical total del árbol.",
+      "image": "assets/img/hobbies/bonsai/types/moyogi.png"
+    },
+    {
+      "name": "Kengai",
+      "style": "En Cascada",
+      "description": "El tronco crece hacia abajo, superando la base de la maceta, imitando árboles en acantilados.",
+      "image": "assets/img/hobbies/bonsai/types/kengai.png"
+    },
+    {
+      "name": "Shakan",
+      "style": "Inclinado",
+      "description": "El tronco crece en un ángulo recto, buscando la luz, con raíces fuertes en el lado opuesto.",
+      "image": "assets/img/hobbies/bonsai/types/shakan.png"
+    },
+    {
+      "name": "Yose-ue",
+      "style": "Bosque",
+      "description": "Varios árboles plantados en una sola maceta plana, creando una escena de bosque natural.",
+      "image": "assets/img/hobbies/bonsai/types/yoseue.png"
+    }
+  ]
+}

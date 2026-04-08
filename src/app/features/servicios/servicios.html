@@ -1,0 +1,62 @@
+<section class="servicios-page">
+  
+  <!-- HERO SECTION SERVICIOS -->
+  <section class="hobbies-hero color-section" style="position: relative; overflow: hidden; background: #000; display: flex; align-items: center; justify-content: center; height: 100vh; width: 100vw;" data-bg-color="#000000">
+    
+    <!-- Video de Fondo (Oscurecido) -->
+    <video autoplay muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.5; pointer-events: none;">
+      <source src="/assets/video/servicios.mp4" type="video/mp4">
+    </video>
+
+    <!-- Contenido Frontal del Hero -->
+    <div class="hero-content" style="position: relative; z-index: 1; text-align: center;">
+      <h1 class="page-title white-text">Nuestros <span class="text-highlight">Servicios</span></h1>
+      <p class="subtitle white-text" style="color: rgba(255,255,255,0.9); margin-bottom: 0;">Impulsamos tu presencia digital con soluciones modernas y escalables.</p>
+    </div>
+
+    <!-- Indicador de Scroll -->
+    <div class="scroll-indicator" style="color: var(--white); bottom: 15px; position: absolute; z-index: 1;">
+      <div class="arrow-down"></div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO: Tarjetas de Servicios -->
+  <div class="content-wrapper text-center">
+
+    <div class="srv-grid">
+      <div class="srv-card" *ngFor="let srv of serviciosList">
+        <div class="srv-icon-wrap">
+          <ng-container *ngIf="srv.icon.includes('.png'); else emojiIcon">
+            <img [src]="srv.icon" alt="icon" style="width: 40px; filter: brightness(0) saturate(100%) invert(48%) sepia(91%) saturate(1633%) hue-rotate(117deg) brightness(96%) contrast(100%);">
+          </ng-container>
+          <ng-template #emojiIcon>
+            <span class="srv-icon">{{ srv.icon }}</span>
+          </ng-template>
+        </div>
+        <h3>{{ srv.title }}</h3>
+        <p class="srv-desc">{{ srv.desc }}</p>
+        
+        <ul class="srv-features">
+          <li *ngFor="let feat of srv.features">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            {{ feat }}
+          </li>
+        </ul>
+        
+        <a class="srv-action-btn" [href]="getWhatsappLink(srv.title)" target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: inline-block;">Detalles del Servicio</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sección Clientes (Movida aquí) -->
+  <div class="clientes-section" style="padding: 4rem 0; background: transparent;">
+    <div class="content-wrapper text-center">
+      <h2 class="section-title">Confían en <span class="text-highlight">NaiWeb</span></h2>
+      <div class="clientes-grid">
+        <div class="cliente-logo-wrap" *ngFor="let cliente of clientes">
+          <img [src]="cliente" alt="Logo Cliente" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

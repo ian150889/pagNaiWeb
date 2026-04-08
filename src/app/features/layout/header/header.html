@@ -1,0 +1,38 @@
+<header class="app-header" [class.scrolled]="isScrolled" [class.menu-open]="isMobileMenuOpen">
+  <div class="logo-container" routerLink="/" (click)="closeMobileMenu()">
+    <img src="assets/icons/logNaiWeb.png" alt="NaiWeb Logo" class="logo" />
+    <span class="brand-text">Nai<span class="text-highlight">Web</span></span>
+  </div>
+
+  <nav class="main-nav" [class.mobile-open]="isMobileMenuOpen">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMobileMenu()">Inicio</a>
+    <a routerLink="/servicios" routerLinkActive="active" (click)="closeMobileMenu()">Servicios</a>
+    <a routerLink="/portafolio" routerLinkActive="active" (click)="closeMobileMenu()">Portafolio / CV</a>
+    <a routerLink="/hobbies" routerLinkActive="active" (click)="closeMobileMenu()">Hobbies</a>
+  </nav>
+
+  <!-- Móvil Nav Flyout -->
+  @if (isMobileMenuOpen) {
+    <div class="mobile-nav-overlay" (click)="closeMobileMenu()"></div>
+    <div class="mobile-nav-panel">
+      <nav class="mobile-links">
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMobileMenu()">Inicio</a>
+        <a routerLink="/servicios" routerLinkActive="active" (click)="closeMobileMenu()">Servicios</a>
+        <a routerLink="/portafolio" routerLinkActive="active" (click)="closeMobileMenu()">Portafolio / CV</a>
+        <a routerLink="/hobbies" routerLinkActive="active" (click)="closeMobileMenu()">Hobbies</a>
+      </nav>
+    </div>
+  }
+  <button class="mobile-menu-btn" (click)="toggleMobileMenu()" aria-label="Toggle menu">
+    <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      @if (!isMobileMenuOpen) {
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      } @else {
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      }
+    </svg>
+  </button>
+</header>

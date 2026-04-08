@@ -1,0 +1,71 @@
+{
+  "proyectos": [
+    {
+      "titulo": "NaiWeb Portfolio Interactivo",
+      "descripcion": "Mi portafolio personal desarrollado con Angular y animaciones inmersivas GSAP 3.",
+      "imagen": "assets/img/project/pagNaiWeb.png",
+      "githubUrl": "https://github.com/PacheCOre",
+      "cliente": "Propio"
+    },
+    {
+      "titulo": "Sergio Pacheco Artist",
+      "descripcion": "Página web para un artista plástico, con galería de obras y tienda en línea.",
+      "imagen": "assets/img/project/pagSergioPacheco.png", 
+      "githubUrl": "https://github.com/PacheCOre",
+      "cliente": "Sergio Pacheco",
+      "logoCliente": "assets/img/clientes/logoSergioPacheco.png"
+    },
+    {
+      "titulo": "Zeus Security",
+      "descripcion": "Página web para una empresa de seguridad, con galería de obras y Resguardo.",
+      "imagen": "assets/img/project/pagZeusSecurity.png", 
+      "githubUrl": "https://github.com/PacheCOre",
+      "cliente": "Zeus Security",
+      "logoCliente": "assets/img/clientes/logoZeusSecurity.png"
+    },  
+    {
+      "titulo": "Olinobo",
+      "descripcion": "Página web para una empresa de catering, con galería de obras",
+      "imagen": "assets/img/project/pagOlinobo.png", 
+      "githubUrl": "https://github.com/PacheCOre",
+      "cliente": "Olinobo",
+      "logoCliente": "assets/img/clientes/logo2Olinobo.png"
+    },
+    {
+      "titulo": "Pastelería Dianamelia",
+      "descripcion": "Página web para una pastelería, con galería de obras y ventas en línea.",
+      "imagen": "assets/img/project/pagDianamelia.png", 
+      "githubUrl": "https://github.com/ian150889/pasteleria-dianamelia.git",
+      "cliente": "Pastelería Dianamelia",
+      "logoCliente": "assets/img/clientes/logoDianamelia.png"
+    },
+    {
+      "titulo": "App QuitarFondos de Videos",
+      "descripcion": "Herramienta Python con CustomTkinter para remover fondos de videos utilizando modelos rmbg y OpenCV.",
+      "imagen": "assets/img/project/quitarFondosVideos.png", 
+      "githubUrl": "https://github.com/ian150889/naiWebHerraVid.git",
+      "cliente": "Propio / Open Source"
+    },
+    {
+      "titulo": "Quitar fondo de Imagenes",
+      "descripcion": "Herramienta Python con CustomTkinter para remover fondos de imagenes utilizando modelos rmbg y OpenCV.",
+      "imagen": "assets/img/project/quitarFondosImagenes.png",
+      "githubUrl": "https://github.com/ian150889/naiWebHerraVid.git",
+      "cliente": "Propio / Open Source"
+    },
+    {
+      "titulo": "Marca de Aguas",
+      "descripcion": "Herramienta Python con CustomTkinter para remover marcas de aguas de imagenes.",
+      "imagen": "assets/img/project/quitarMarcasAgua.png",
+      "githubUrl": "https://github.com/ian150889/naiWebHerraVid.git",
+      "cliente": "Propio / Open Source"
+    },
+    {
+      "titulo": "Clonador de Voz",
+      "descripcion": "Herramienta Python con CustomTkinter para clonar voces.",
+      "imagen": "assets/img/project/clonadordeVoz.png",
+      "githubUrl": "https://github.com/ian150889/naiWebHerraVid.git",
+      "cliente": "Propio / Open Source"
+    }
+  ]
+}

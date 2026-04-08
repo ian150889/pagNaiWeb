@@ -1,0 +1,238 @@
+<div class="hobbies-container">
+  
+  <!-- 1. PORTADA -->
+  <section class="hobbies-hero color-section" style="position: relative; overflow: hidden; background: #000;" data-bg-color="#000000">
+    <!-- Video de Fondo -->
+    <video autoplay muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; opacity: 0.5; pointer-events: none;">
+      <source src="assets/video/hobbies.mp4" type="video/mp4">
+    </video>
+
+    <!-- Contenido Frontal -->
+    <div class="hero-content" style="position: relative; z-index: 1;">
+      <h1 class="page-title white-text">Explorando mis <span class="text-highlight">Pasiones</span></h1>
+      <p class="subtitle white-text">Fotografía, música y la paciencia de ver crecer la vida.</p>
+    </div>
+
+    <!-- Indicador de Scroll -->
+    <div class="scroll-indicator" style="color: var(--white); bottom: 15px; position: absolute; z-index: 1;">
+      <div class="arrow-down"></div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE PROYECTOS -->
+  <app-projects-showcase></app-projects-showcase>
+
+  <!-- 2. GALERÍA DE FOTOS -->
+  <section class="gallery-section color-section" data-bg-color="#1E1B4B">
+    <div class="content-wrapper">
+      <h2 class="section-title white-text">Galería <span style="color: var(--primary-green)">Fotográfica</span></h2>
+      <p class="subtitle white-text text-center">Colecciones visuales a través de mi lente.</p>
+      
+      <div class="hobbies-grid">
+        <div class="cover-card gallery-card" *ngFor="let gal of galleries" (click)="openGalleryModal(gal)">
+          <div class="cover-img-wrap">
+            <img [src]="gal.folderPath + gal.images[0]" [alt]="gal.title" loading="lazy">
+            <div class="cover-overlay">
+              <span class="view-btn">Ver Galería</span>
+            </div>
+          </div>
+          <div class="cover-info">
+            <h3>{{ gal.title }}</h3>
+            <p>{{ gal.images.length }} fotos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. DISCOGRAFÍA -->
+  <section class="audio-section color-section" data-bg-color="#4C1D95">
+    <div class="content-wrapper">
+      <h2 class="section-title" style="color: var(--text-dark)">Mi <span style="color: var(--white)">Música</span></h2>
+      <p class="subtitle text-center" style="color: rgba(0,0,0,0.7)">Explora los álbumes y pistas donde expreso mi lado artístico a través del audio.</p>
+      
+      <div class="hobbies-grid">
+        <div class="cover-card audio-card" *ngFor="let album of albums" (click)="openAudioModal(album)">
+          <div class="cover-img-wrap album-cover-wrap">
+            <img [src]="album.coverUrl" [alt]="album.title" loading="lazy">
+            <div class="cover-overlay">
+              <span class="view-btn">Escuchar</span>
+            </div>
+          </div>
+          <div class="cover-info">
+            <h3>{{ album.title }}</h3>
+            <p>{{ album.tracks.length }} pistas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GAMING -->
+  <section class="gaming-section color-section" data-bg-color="#450A0A" *ngIf="gamingItems.length > 0">
+    <div class="content-wrapper">
+      <h2 class="section-title white-text">Mundo <span style="color: var(--primary-green)">Gaming</span></h2>
+      <p class="subtitle white-text text-center">Los mundos virtuales que exploro en mi tiempo libre.</p>
+      
+      <div class="hobbies-grid">
+        <div class="cover-card gaming-card" *ngFor="let game of gamingItems">
+          <div class="cover-img-wrap">
+            <img [src]="game.image" [alt]="game.name" loading="lazy">
+          </div>
+          <div class="cover-info">
+            <h3>{{ game.name }}</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. LECTURA -->
+  <section class="books-section color-section" data-bg-color="#331800" *ngIf="bookItems.length > 0">
+    <div class="content-wrapper">
+      <h2 class="section-title white-text">Biblioteca <span style="color: var(--text-yellow)">Personal</span></h2>
+      <p class="subtitle white-text text-center">Lecturas que han moldeado mi pensamiento y filosofía.</p>
+      
+      <div class="hobbies-grid">
+        <div class="cover-card book-card" *ngFor="let book of bookItems">
+          <div class="cover-img-wrap">
+            <img [src]="book.image" [alt]="book.name" loading="lazy">
+          </div>
+          <div class="cover-info">
+            <h3>{{ book.name }}</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BONSÁI -->
+  <section class="bonsai-section color-section" data-bg-color="#064E3B">
+    <div class="content-wrapper">
+      <div class="color-section-content">
+        <h2 class="section-title white-text">El Arte del <span class="text-yellow">Bonsái</span></h2>
+        <p class="subtitle white-text text-center">El arte del bonsái desde el respeto a la vida: cultivando paciencia y dejándolos crecer de forma natural sin podarlos.</p>
+
+        <!-- Estilos de Bonsái -->
+        <div class="bonsai-types-container" *ngIf="bonsaiTypes.length > 0">
+          <h3 class="section-subtitle white-text text-center">Estilos de Bonsái</h3>
+          <p class="subtitle white-text text-center small-subtitle">Conoce las formas clásicas inspiradas en la naturaleza.</p>
+          <div class="types-grid">
+            <div class="type-card" *ngFor="let t of bonsaiTypes">
+              <div class="type-img">
+                <img [src]="t.image" [alt]="t.name" loading="lazy">
+              </div>
+              <div class="type-info">
+                <span class="type-style">{{ t.style }}</span>
+                <h4>{{ t.name }}</h4>
+                <p>{{ t.description }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guía Paso a Paso -->
+        <div class="bonsai-steps-container" *ngIf="bonsaiSteps.length > 0">
+          <h3 class="section-subtitle white-text text-center">¿Cómo crear un Bonsái?</h3>
+          <p class="subtitle white-text text-center small-subtitle">Una guía rápida para iniciarte en este arte milenario.</p>
+          <div class="steps-list">
+            <div class="step-row" *ngFor="let s of bonsaiSteps; let i = index" [class.reverse]="i % 2 !== 0">
+              <div class="step-content">
+                <div class="step-number">Paso {{ s.step }}</div>
+                <h4 class="step-title">{{ s.title }}</h4>
+                <p class="step-description">{{ s.description }}</p>
+              </div>
+              <div class="step-image-wrap">
+                <img [src]="s.image" [alt]="s.title" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL CARRUSEL / GRID -->
+  <div class="hobbies-modal-overlay" *ngIf="activeModalType" (click)="closeModal()">
+    <div class="hobbies-modal-content" (click)="$event.stopPropagation()">
+      <button class="close-modal-btn" (click)="closeModal()">×</button>
+      
+      <div class="modal-header">
+        <button class="modal-back-btn" *ngIf="activeModalView === 'carousel' && activeModalType === 'gallery'" (click)="backToGrid()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg> Volver a la Cuadrícula
+        </button>
+        <h2>{{ activeModalData.title }}</h2>
+      </div>
+
+      <div class="carousel-container" [class.grid-mode-active]="activeModalView === 'grid'">
+        
+        <!-- Vista de Cuadrícula (Sólo Galería) -->
+        <ng-container *ngIf="activeModalType === 'gallery' && activeModalView === 'grid'">
+          <div class="modal-inner-grid">
+            <div class="grid-thumb" *ngFor="let img of activeModalData.images; let i = index" (click)="openImageCarousel(i)">
+              <img [src]="activeModalData.folderPath + img" [alt]="img" loading="lazy">
+              <div class="thumb-overlay">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+              </div>
+            </div>
+          </div>
+        </ng-container>
+
+        <!-- Galería de imágenes (Carrusel) -->
+        <ng-container *ngIf="activeModalType === 'gallery' && activeModalView === 'carousel'">
+          <div class="carousel-slide img-slide">
+            <img [src]="activeModalData.folderPath + activeModalData.images[currentSlideIndex]" alt="Carousel Image">
+            <div class="slide-counter">{{ currentSlideIndex + 1 }} / {{ activeModalData.images.length }}</div>
+          </div>
+          <!-- Controles Prev / Next para carrusel de galería -->
+          <button class="carousel-btn prev-btn" (click)="prevSlide()">&#10094;</button>
+          <button class="carousel-btn next-btn" (click)="nextSlide()">&#10095;</button>
+        </ng-container>
+
+        <!-- Galería de Audio -->
+        <ng-container *ngIf="activeModalType === 'audio'">
+          <div class="audio-modal-container">
+            <!-- Sidebar: Lista de Canciones -->
+            <div class="audio-track-list">
+              <div 
+                class="track-item" 
+                *ngFor="let track of activeModalData.tracks; let i = index"
+                [class.active-track]="i === currentSlideIndex"
+                (click)="playTrack(i)"
+              >
+                <div class="track-index">{{ i + 1 }}</div>
+                <div class="track-info">
+                  <span class="track-title">{{ track.title }}</span>
+                </div>
+                <div class="playing-indicator" *ngIf="i === currentSlideIndex">
+                  <div class="bar"></div>
+                  <div class="bar"></div>
+                  <div class="bar"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Main: Reproductor -->
+            <div class="audio-main-player">
+              <div class="carousel-slide audio-slide">
+                <div class="audio-cover-modal">
+                  <img [src]="activeModalData.coverUrl" alt="Album Cover">
+                </div>
+                <div class="audio-player-box">
+                  <h3>{{ activeModalData.tracks[currentSlideIndex].title }}</h3>
+                  <audio controls [src]="activeModalData.tracks[currentSlideIndex].fileUrl" autoplay></audio>
+                </div>
+                <div class="slide-counter">{{ currentSlideIndex + 1 }} / {{ activeModalData.tracks.length }}</div>
+              </div>
+              <!-- Controles Prev / Next -->
+              <button class="carousel-btn prev-btn" (click)="prevSlide()">&#10094;</button>
+              <button class="carousel-btn next-btn" (click)="nextSlide()">&#10095;</button>
+            </div>
+          </div>
+        </ng-container>
+      </div>
+      
+    </div>
+  </div>
+
+</div>

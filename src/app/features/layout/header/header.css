@@ -1,0 +1,211 @@
+.app-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Fondo transparente inicial */
+  background-color: transparent; 
+  transition: background-color 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
+  z-index: 1000;
+}
+
+/* Estado cuando se ha hecho scroll hacia abajo */
+.app-header.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 0.8rem 4rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.logo-container:hover .logo {
+  transform: scale(1.05);
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  letter-spacing: -0.5px;
+}
+
+.text-highlight {
+  /* Resaltamos "Web" con el color verde principal */
+  color: var(--primary-green);
+}
+
+.app-header:not(.scrolled) .brand-text {
+  /* Si estamos arriba y hay un video oscuro atrás, usar texto blanco, 
+     pero si el fondo claro ya está definido, se usa el text-dark. 
+     Dado que la portada puede ser variada, un text-shadow ayuda al contraste. */
+  color: var(--white);
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.app-header.scrolled .brand-text {
+  color: var(--text-dark);
+  text-shadow: none;
+}
+
+.main-nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--white);
+  text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.app-header.scrolled .main-nav a {
+  color: var(--text-dark);
+  text-shadow: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--primary-green);
+}
+
+/* Animación de la línea inferior (indicador de sección activa) */
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--primary-green);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after {
+  width: 100%;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--white);
+  padding: 0;
+  z-index: 1001; 
+  transition: color 0.3s ease;
+}
+
+.app-header.scrolled .mobile-menu-btn {
+  color: var(--text-dark);
+}
+
+.app-header.menu-open .mobile-menu-btn {
+  color: var(--text-dark) !important;
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    padding: 1rem 2rem;
+  }
+  .app-header.scrolled {
+    padding: 0.8rem 2rem;
+  }
+  
+  .mobile-menu-btn {
+    display: block;
+  }
+  
+  .main-nav {
+    display: none; /* Ocultamos el menú principal en móvil */
+  }
+
+  /* Overlay para cerrar al hacer clic afuera */
+  .mobile-nav-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    z-index: 999;
+    cursor: pointer;
+    animation: fadeIn 0.3s ease-out;
+  }
+
+  /* Panel del menú lateral */
+  .mobile-nav-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100vh;
+    background: var(--white);
+    z-index: 1000;
+    box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+    padding: 80px 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    animation: slideInRight 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .mobile-links a {
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    padding: 0.8rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+  }
+
+  .mobile-links a:hover,
+  .mobile-links a.active {
+    color: var(--primary-green);
+    padding-left: 10px;
+    border-bottom-color: var(--primary-green);
+  }
+
+  .app-header.menu-open {
+    background-color: transparent !important;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
